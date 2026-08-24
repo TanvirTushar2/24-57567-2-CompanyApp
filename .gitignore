@@ -1,0 +1,21 @@
+## Visual Studio / .NET build artifacts — never commit these
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.cache
+*.userprefs
+[Dd]ebug/
+[Rr]elease/
+*.dll
+*.pdb
+
+## Never commit an Access database or any OleDb artifact — this app is SQL Server only
+*.mdb
+*.ldb
+*.accdb
+
+## OS noise
+Thumbs.db
+.DS_Store
